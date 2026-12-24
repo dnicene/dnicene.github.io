@@ -1,0 +1,482 @@
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../assets/fonts/FiraSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../assets/fonts/FiraSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../assets/fonts/FiraSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fira Sans";
+  src: url("../assets/fonts/FiraSans-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #0c0c0e;
+  --text: #f3f3f3;
+  --muted: #a0a0a0;
+  --line: rgba(255, 255, 255, 0.1);
+  --max: 1440px;
+  --pad: 48px;
+  --header: 64px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  max-width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  background: var(--bg);
+  font-family: "Fira Sans", "Segoe UI", sans-serif;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--text);
+  text-underline-offset: 0.18em;
+}
+
+a:hover,
+a:focus-visible {
+  color: #ffffff;
+}
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  z-index: 20;
+  padding: 8px 12px;
+  background: #f3f3f3;
+  color: #111;
+  text-decoration: none;
+}
+
+.skip:focus {
+  top: 12px;
+}
+
+.wrap {
+  width: min(calc(100% - (var(--pad) * 2)), var(--max));
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--header);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.86rem;
+}
+
+.lang {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.lang button {
+  min-width: 42px;
+  border: 0;
+  padding: 6px 8px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.lang button[aria-pressed="true"] {
+  color: var(--text);
+  box-shadow: inset 0 -1px 0 var(--text);
+}
+
+.hero {
+  padding: 40px 0 28px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: clamp(2rem, 4.4vw, 3.4rem);
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.hero-text,
+.summary,
+.lead,
+.muted,
+.platforms,
+.genre {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.hero-text {
+  max-width: 34rem;
+  margin: 12px 0 0;
+  font-size: 1.02rem;
+}
+
+.catalog {
+  padding: 12px 0 80px;
+}
+
+.catalog h2 {
+  margin-bottom: 24px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 32px;
+}
+
+.card,
+.card-link {
+  min-width: 0;
+}
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-cover,
+.game-cover {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #161616;
+}
+
+.card-body {
+  padding-top: 16px;
+}
+
+.card-body h3,
+.game-head h1 {
+  margin-bottom: 6px;
+}
+
+.genre,
+.status,
+.platforms,
+.footer-label {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.summary,
+.lead {
+  margin: 10px 0 0;
+}
+
+.status {
+  margin-top: 12px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.game-page {
+  padding: 28px 0 80px;
+}
+
+.back {
+  margin: 0 0 20px;
+}
+
+.back a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.game-head {
+  max-width: 46rem;
+  padding-top: 24px;
+}
+
+.game-identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.game-icon {
+  width: 88px;
+  height: 88px;
+  flex: 0 0 88px;
+  object-fit: cover;
+  background: #161616;
+}
+
+.game-head .status {
+  margin: 0 0 10px;
+}
+
+.lead {
+  font-size: 1.05rem;
+}
+
+.platforms {
+  margin-top: 16px;
+}
+
+.game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 20px;
+  margin-top: 24px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  background: #f3f3f3;
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  color: #111;
+}
+
+.text-link {
+  color: var(--text);
+}
+
+.gallery {
+  margin-top: 48px;
+}
+
+.gallery h2 {
+  margin-bottom: 16px;
+}
+
+.gallery-group + .gallery-group {
+  margin-top: 32px;
+}
+
+.gallery-group h3 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.shots-portrait {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.shots-landscape {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.shot {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.shot img {
+  width: 100%;
+  height: auto;
+  background: #161616;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.footer-grid p {
+  margin: 0 0 8px;
+}
+
+.footer-label {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.footer-copy {
+  margin-top: 28px;
+  color: var(--muted);
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+.lightbox[hidden] {
+  display: none;
+}
+
+.lightbox img {
+  max-width: min(92vw, 520px);
+  max-height: 86vh;
+}
+
+.lightbox img.is-wide {
+  max-width: min(92vw, 1200px);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  :root {
+    --pad: 28px;
+  }
+
+  .games,
+  .shots,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shots-portrait {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shots-landscape {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding-top: 28px;
+  }
+}
+
+@media (max-width: 520px) {
+  :root {
+    --pad: 20px;
+  }
+
+  .brand {
+    font-size: 0.74rem;
+  }
+
+  .shots-portrait {
+    grid-template-columns: 1fr;
+  }
+
+  .game-icon {
+    width: 72px;
+    height: 72px;
+    flex-basis: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
