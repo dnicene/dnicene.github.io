@@ -138,16 +138,16 @@
   }
 
   function renderStatus(game, lang, linkToStore = false) {
-    const itch = (game.stores || []).find(function (store) { return store.id === "itch.io"; });
-    if (itch) {
-      const label = t(lang, "publishedItch");
-      const content = linkToStore
-        ? '<a class="text-link" href="' + itch.url + '" rel="noopener noreferrer" target="_blank">' + label + "</a>"
-        : label;
-      return '<p class="status">' + content + "</p>";
-    }
-    const label = t(lang, game.status === "published" ? "published" : "comingSoon");
-    return '<p class="status">' + label + "</p>";
+    const stores = game.stores || [];
+    const published = game.status === "published";
+    const itch = stores.find(function (store) { return store.id === "itch.io"; });
+    const store = itch || (published && stores.find(function (item) { return item.id === "rustore"; }));
+    const status = published ? "published" : "comingSoon";
+    const label = t(lang, itch ? "publishedItch" : status);
+    const content = linkToStore && store
+      ? '<a class="text-link" href="' + store.url + '" rel="noopener noreferrer" target="_blank">' + label + "</a>"
+      : label;
+    return '<p class="status">' + content + "</p>";
   }
 
   function setMeta(lang, game) {
