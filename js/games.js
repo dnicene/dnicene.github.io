@@ -91,9 +91,11 @@ window.DN_GAMES = [
         ]
       }
     },
-    status: "coming-soon",
-    platforms: ["Android", "RuStore"],
-    stores: [],
+    status: "published",
+    platforms: ["Android", "RuStore", "itch.io"],
+    stores: [
+      { id: "itch.io", label: "itch.io", url: "https://dnicene.itch.io/monster-workshop" }
+    ],
     privacy: {
       ru: "https://dnicene.github.io/game-privacy/monster-workshop/",
       en: "https://dnicene.github.io/game-privacy/monster-workshop/en.html"
@@ -122,12 +124,44 @@ window.DN_GAMES = [
       { src: { ru: "assets/games/nice-sudoku/screen-ru-notes.webp", en: "assets/games/nice-sudoku/screen-en-notes.webp" }, alt: { ru: "Режим заметок", en: "Pencil marks on the puzzle" } },
       { src: { ru: "assets/games/nice-sudoku/screen-ru-solved.webp", en: "assets/games/nice-sudoku/screen-en-solved.webp" }, alt: { ru: "Экран завершения головоломки", en: "Solved puzzle screen" } }
     ],
+    status: "published",
+    platforms: ["RuStore", "itch.io"],
+    stores: [
+      { id: "itch.io", label: "itch.io", url: "https://dnicene.itch.io/nice-sudoku" }
+    ],
+    privacy: {
+      ru: "https://dnicene.github.io/game-privacy/nice-sudoku/",
+      en: "https://dnicene.github.io/game-privacy/nice-sudoku/en.html"
+    }
+  },
+  {
+    id: "nice-binary",
+    page: "nice-binary/",
+    title: { ru: "NICE Binary", en: "NICE Binary" },
+    genre: { ru: "Головоломка", en: "Logic puzzle" },
+    summary: {
+      ru: "Такузу с клавишами 0 и 1 на карманном зелёном CRT.",
+      en: "Takuzu on a pocket CRT with two keys, 0 and 1."
+    },
+    description: {
+      ru: "Решайте такузу на полях 6×6, 8×8 и 10×10. В каждой строке и каждом столбце должно быть поровну нулей и единиц. Игра подсвечивает конфликты, позволяет делать заметки и автоматически сохраняет прогресс.",
+      en: "Solve Takuzu on 6×6, 8×8, and 10×10 boards. Fill each row and column with equal numbers of zeros and ones. The game highlights conflicts, supports pencil marks, and saves your progress automatically."
+    },
+    cover: { ru: "assets/games/nice-binary/cover-ru.webp", en: "assets/games/nice-binary/cover-en.webp" },
+    coverAlt: { ru: "NICE Binary: карманный терминал с зелёным экраном", en: "NICE Binary pocket terminal with a green screen" },
+    icon: "assets/games/nice-binary/icon.webp",
+    iconAlt: { ru: "Иконка NICE Binary", en: "NICE Binary app icon" },
+    screenshots: [
+      { src: { ru: "assets/games/nice-binary/screen-ru-play.webp", en: "assets/games/nice-binary/screen-en-play.webp" }, alt: { ru: "Поле такузу 8×8", en: "An 8×8 Takuzu puzzle in progress" } },
+      { src: { ru: "assets/games/nice-binary/screen-ru-notes.webp", en: "assets/games/nice-binary/screen-en-notes.webp" }, alt: { ru: "Режим заметок", en: "Pencil marks on the puzzle" } },
+      { src: { ru: "assets/games/nice-binary/screen-ru-solved.webp", en: "assets/games/nice-binary/screen-en-solved.webp" }, alt: { ru: "Экран победы", en: "Puzzle solved screen" } }
+    ],
     status: "coming-soon",
     platforms: ["RuStore", "itch.io"],
     stores: [],
     privacy: {
-      ru: "https://dnicene.github.io/game-privacy/nice-sudoku/",
-      en: "https://dnicene.github.io/game-privacy/nice-sudoku/en.html"
+      ru: "https://dnicene.github.io/game-privacy/nice-binary/",
+      en: "https://dnicene.github.io/game-privacy/nice-binary/en.html"
     }
   }
 ];

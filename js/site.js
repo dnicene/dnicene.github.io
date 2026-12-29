@@ -11,6 +11,7 @@
       heroText: "Независимая студия мобильных игр.",
       gamesTitle: "Игры",
       published: "Доступно в RuStore",
+      publishedItch: "Доступно на itch.io",
       comingSoon: "Скоро",
       screenshots: "Галерея",
       portraitShots: "Портретные скриншоты",
@@ -37,6 +38,7 @@
       heroText: "Independent mobile game studio.",
       gamesTitle: "Games",
       published: "Available on RuStore",
+      publishedItch: "Available on itch.io",
       comingSoon: "Coming soon",
       screenshots: "Gallery",
       portraitShots: "Portrait screenshots",
@@ -135,8 +137,17 @@
     );
   }
 
-  function statusLabel(game, lang) {
-    return game.status === "published" ? t(lang, "published") : t(lang, "comingSoon");
+  function renderStatus(game, lang, linkToStore = false) {
+    const itch = (game.stores || []).find(function (store) { return store.id === "itch.io"; });
+    if (itch) {
+      const label = t(lang, "publishedItch");
+      const content = linkToStore
+        ? '<a class="text-link" href="' + itch.url + '" rel="noopener noreferrer" target="_blank">' + label + "</a>"
+        : label;
+      return '<p class="status">' + content + "</p>";
+    }
+    const label = t(lang, game.status === "published" ? "published" : "comingSoon");
+    return '<p class="status">' + label + "</p>";
   }
 
   function setMeta(lang, game) {
@@ -163,9 +174,9 @@
               "<h3>" + game.title[lang] + "</h3>" +
               '<p class="genre">' + game.genre[lang] + "</p>" +
               '<p class="summary">' + game.summary[lang] + "</p>" +
-              '<p class="status">' + statusLabel(game, lang) + "</p>" +
             "</div>" +
           "</a>" +
+          renderStatus(game, lang, true) +
         "</article>"
       );
     }).join("");
@@ -186,7 +197,7 @@
       ? '<a class="text-link" href="' + game.privacy[lang] + '">' + t(lang, "privacy") + "</a>"
       : '<p class="muted">' + t(lang, "privacySoon") + "</p>";
     const heading =
-      '<p class="status">' + statusLabel(game, lang) + "</p>" +
+      renderStatus(game, lang) +
       "<h1>" + game.title[lang] + "</h1>" +
       '<p class="genre">' + game.genre[lang] + "</p>";
     const identity = game.icon
