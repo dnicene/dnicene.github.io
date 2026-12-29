@@ -98,5 +98,36 @@ window.DN_GAMES = [
       ru: "https://dnicene.github.io/game-privacy/monster-workshop/",
       en: "https://dnicene.github.io/game-privacy/monster-workshop/en.html"
     }
+  },
+  {
+    id: "nice-sudoku",
+    page: "nice-sudoku/",
+    packageId: "com.nicelogic.sudoku",
+    title: { ru: "NICE Sudoku", en: "NICE Sudoku" },
+    genre: { ru: "Головоломка", en: "Logic puzzle" },
+    summary: {
+      ru: "Классическое судоку на карманном LCD с тремя уровнями сложности.",
+      en: "Classic Sudoku on a pocket LCD with three difficulty levels."
+    },
+    description: {
+      ru: "Решайте классические судоку 9×9 на карманном LCD. Выбирайте один из трёх уровней сложности, ставьте заметки и отменяйте ходы. Поле и заметки сохраняются автоматически.",
+      en: "Solve classic 9×9 Sudoku puzzles on a pocket LCD. Choose from three difficulty levels, pencil in candidates, and undo moves. Your puzzle and notes save automatically."
+    },
+    cover: { ru: "assets/games/nice-sudoku/cover-ru.webp", en: "assets/games/nice-sudoku/cover-en.webp" },
+    coverAlt: { ru: "NICE Sudoku: карманное устройство с LCD", en: "NICE Sudoku pocket LCD device" },
+    icon: "assets/games/nice-sudoku/icon.webp",
+    iconAlt: { ru: "Иконка NICE Sudoku", en: "NICE Sudoku app icon" },
+    screenshots: [
+      { src: { ru: "assets/games/nice-sudoku/screen-ru-play.webp", en: "assets/games/nice-sudoku/screen-en-play.webp" }, alt: { ru: "Игровое поле судоку", en: "Sudoku puzzle in progress" } },
+      { src: { ru: "assets/games/nice-sudoku/screen-ru-notes.webp", en: "assets/games/nice-sudoku/screen-en-notes.webp" }, alt: { ru: "Режим заметок", en: "Pencil marks on the puzzle" } },
+      { src: { ru: "assets/games/nice-sudoku/screen-ru-solved.webp", en: "assets/games/nice-sudoku/screen-en-solved.webp" }, alt: { ru: "Экран завершения головоломки", en: "Solved puzzle screen" } }
+    ],
+    status: "coming-soon",
+    platforms: ["RuStore", "itch.io"],
+    stores: [],
+    privacy: {
+      ru: "https://dnicene.github.io/game-privacy/nice-sudoku/",
+      en: "https://dnicene.github.io/game-privacy/nice-sudoku/en.html"
+    }
   }
 ];

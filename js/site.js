@@ -92,10 +92,10 @@
   function shotButton(shot, lang, wide) {
     const alt = shotAlt(shot, lang);
     return (
-      '<button class="shot" type="button" data-full="' + asset(shot.src) + '" data-alt="' + alt + '"' +
+      '<button class="shot" type="button" data-full="' + asset(localized(shot.src, lang)) + '" data-alt="' + alt + '"' +
         (wide ? ' data-wide="true"' : "") +
         ' aria-label="' + t(lang, "openShot") + ": " + alt + '">' +
-        '<img src="' + asset(shot.src) + '" alt="' + alt + '" loading="lazy">' +
+        '<img src="' + asset(localized(shot.src, lang)) + '" alt="' + alt + '" loading="lazy">' +
       "</button>"
     );
   }
