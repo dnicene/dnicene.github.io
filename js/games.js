@@ -188,9 +188,11 @@ window.DN_GAMES = [
       { src: { ru: "assets/games/nice-lights/screen-ru-play7.webp", en: "assets/games/nice-lights/screen-en-play7.webp" }, alt: { ru: "Игровое поле 7×7", en: "A 7×7 puzzle in progress" } },
       { src: { ru: "assets/games/nice-lights/screen-ru-solved.webp", en: "assets/games/nice-lights/screen-en-solved.webp" }, alt: { ru: "Экран победы", en: "Puzzle solved screen" } }
     ],
-    status: "comingSoon",
-    platforms: ["HTML5"],
-    stores: [],
+    status: "published",
+    platforms: ["HTML5", "itch.io"],
+    stores: [
+      { id: "itch.io", label: "itch.io", url: "https://dnicene.itch.io/nice-lights" }
+    ],
     privacy: {
       ru: "https://dnicene.github.io/game-privacy/nice-lights/",
       en: "https://dnicene.github.io/game-privacy/nice-lights/en.html"
