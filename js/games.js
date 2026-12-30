@@ -165,5 +165,35 @@ window.DN_GAMES = [
       ru: "https://dnicene.github.io/game-privacy/nice-binary/",
       en: "https://dnicene.github.io/game-privacy/nice-binary/en.html"
     }
+  },
+  {
+    id: "nice-lights",
+    page: "nice-lights/",
+    title: { ru: "NICE Lights", en: "NICE Lights" },
+    genre: { ru: "Головоломка", en: "Logic puzzle" },
+    summary: {
+      ru: "Погасите все лампы на карманной приборной панели.",
+      en: "Turn off every light on a pocket-sized instrument panel."
+    },
+    description: {
+      ru: "Нажатие переключает выбранную лампу и соседние сверху, снизу, слева и справа. Погасите всё поле 5×5, 6×6 или 7×7. Отменяйте ходы, сбрасывайте раскладку или возвращайтесь к сохранённой партии.",
+      en: "Press a lamp to toggle it and its neighbors above, below, left and right. Switch off a 5×5, 6×6 or 7×7 board. Undo moves, reset the layout or return to your saved puzzle."
+    },
+    cover: { ru: "assets/games/nice-lights/cover-ru.webp", en: "assets/games/nice-lights/cover-en.webp" },
+    coverAlt: { ru: "NICE Lights: приборная панель с янтарными лампами", en: "NICE Lights instrument panel with amber lamps" },
+    icon: "assets/games/nice-lights/icon.webp",
+    iconAlt: { ru: "Иконка NICE Lights", en: "NICE Lights app icon" },
+    screenshots: [
+      { src: { ru: "assets/games/nice-lights/screen-ru-play5.webp", en: "assets/games/nice-lights/screen-en-play5.webp" }, alt: { ru: "Игровое поле 5×5", en: "A 5×5 puzzle in progress" } },
+      { src: { ru: "assets/games/nice-lights/screen-ru-play7.webp", en: "assets/games/nice-lights/screen-en-play7.webp" }, alt: { ru: "Игровое поле 7×7", en: "A 7×7 puzzle in progress" } },
+      { src: { ru: "assets/games/nice-lights/screen-ru-solved.webp", en: "assets/games/nice-lights/screen-en-solved.webp" }, alt: { ru: "Экран победы", en: "Puzzle solved screen" } }
+    ],
+    status: "comingSoon",
+    platforms: ["HTML5"],
+    stores: [],
+    privacy: {
+      ru: "https://dnicene.github.io/game-privacy/nice-lights/",
+      en: "https://dnicene.github.io/game-privacy/nice-lights/en.html"
+    }
   }
 ];
