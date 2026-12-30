@@ -156,9 +156,11 @@ window.DN_GAMES = [
       { src: { ru: "assets/games/nice-binary/screen-ru-notes.webp", en: "assets/games/nice-binary/screen-en-notes.webp" }, alt: { ru: "Режим заметок", en: "Pencil marks on the puzzle" } },
       { src: { ru: "assets/games/nice-binary/screen-ru-solved.webp", en: "assets/games/nice-binary/screen-en-solved.webp" }, alt: { ru: "Экран победы", en: "Puzzle solved screen" } }
     ],
-    status: "coming-soon",
+    status: "published",
     platforms: ["RuStore", "itch.io"],
-    stores: [],
+    stores: [
+      { id: "itch.io", label: "itch.io", url: "https://dnicene.itch.io/nice-binary" }
+    ],
     privacy: {
       ru: "https://dnicene.github.io/game-privacy/nice-binary/",
       en: "https://dnicene.github.io/game-privacy/nice-binary/en.html"
